@@ -19,8 +19,8 @@ export default function SimulateButton() {
   }
 
   return (
-    <button onClick={handleSimulate} className="btn btn-primary" disabled={loading}>
-      <Satellite size={16} />
+    <button onClick={handleSimulate} disabled={loading} className="btn btn-primary flex items-center">
+      <Satellite className="mr-2 h-4 w-4" />
       {loading ? "Simulating..." : "Simulate Fault"}
     </button>
   );
